@@ -10,6 +10,9 @@
   "loginHost": { "issuer": "https://auth.embankment.org", "clientId": "epc-make-it-so", "name": "Google", "emailCodes": true },
   // Every board member has `www:propose` (Members), so any of them CC'd on or added to a session can prompt it.
   "sessions": { "prompters": "members" },
+  // Hosts the sandbox may GET (no cookies; each read shows in the session's chat), e.g. to check a page after publishing.
+  // `www.` and `dev.` serve the same Worker.
+  "readable": ["embankment.org"],
   "sites": {
     "www": {
       "name": "embankment.org",
